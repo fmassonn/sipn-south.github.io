@@ -1,5 +1,19 @@
 # Analyses
 
+## 2026-2027 forecasting season
+
+SIPN South organizes the 10th forecasting season of its  history.
+
+We warmly thank the following groups for contributing a forecast this year:
+
+| # | Contributor name | Short name (in figures) | Forecasting method              | Ensemble size  | Initialization date* | Forecast reception date   | Diagnostics provided        |
+|---|------------------|-------------------------|---------------------------------|----------------|---------------------|-----------------------------|-----------------------------|
+| X | Sandra Barreira  | Barreira-SHN            | A knowledge-based, rule-driven predictive system for sea ice field evolution, based on inductive logical learning from historical spatial patterns| 6 | 30 November 2026 | 4th December 2026 | SIA+SIC |
+| 5 | Climatological forecast | climatology      | Statistical; ensemble of all 30 previous years | 30 | 28 February 2025 |  18th December 2025         | SIA+rSIA+SIC                |
+
+
+*Initialization date is defined as the date of the last information used to generate the forecast
+
 ## 2025-2026 forecasting season
 
 SIPN South organizes the 9th forecasting season of its young history.
@@ -30,7 +44,7 @@ We warmly thank the following groups for contributing a forecast this year:
 
 <img src="/sipn-south.github.io//pics/2025-2026/fig2_paper.png"  width="1000"/>
 
-### Post-season verification graphs
+### 2025-2026 post-season verification graphs
 
 With 3.24 million km², February mean Southern Ocean sea ice extent was near climatological levels. This year's value represents a marked rebound compared to 2025.
 <img src="/sipn-south.github.io//pics//2025-2026/figTimeSeries.png"  width="1000"/>
