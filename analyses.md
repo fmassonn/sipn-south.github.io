@@ -4,7 +4,7 @@
 
 SIPN South organizes the 10th forecasting season of its  history.
 
-NEW! Maps of spatial probability [HERE](./sip.html).
+NEW! Maps of spatial probability [HERE](./pages/2026-2027/sip.html).
 
 We warmly thank the following groups for contributing a forecast this year:
 
