@@ -26,6 +26,9 @@ We warmly thank the following groups for contributing a forecast this year:
 
 *Initialization date is defined as the date of the last information used to generate the forecast
 
+<img src="/sipn-south.github.io//pics//2026-2027/fig1.png"  width="1000"/>
+<img src="/sipn-south.github.io//pics//2026-2027/fig2.png"  width="1000"/>
+
 ## 2025-2026 forecasting season
 
 SIPN South organizes the 9th forecasting season of its young history.
