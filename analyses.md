@@ -4,6 +4,8 @@
 
 SIPN South organizes the 10th forecasting season of its  history.
 
+NEW! Maps of spatial probability [HERE](./sip.html).
+
 We warmly thank the following groups for contributing a forecast this year:
 
 | # | Contributor name | Short name (in figures) | Ensemble size  | Initialization date* | Forecast reception date   | Diagnostics provided        | Forecasting method                        |
